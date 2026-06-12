@@ -1,0 +1,27 @@
+/* SnowMaker & Defender — a tela toda é o canvas WebGL */
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: #0a1422;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+canvas {
+  display: block;
+}
+
+/* splash exibido enquanto o setup() gera texturas e compila shaders;
+   o canvas cobre esta div assim que o p5 termina */
+#splash {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #dfe9f5;
+  z-index: -1;
+}
+#splash h1 { font-weight: 600; letter-spacing: 0.5px; }
+#splash p { color: #8fa6c4; }

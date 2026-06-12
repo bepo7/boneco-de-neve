@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SnowMaker &amp; Defender — Trabalho Final de Computação Gráfica</title>
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- p5.js via CDN. Para rodar 100% offline, baixe
+       https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.11.3/p5.min.js
+       para libs/p5.min.js — o fallback abaixo o encontra sozinho. -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.11.3/p5.min.js"></script>
+  <script>
+    if (typeof p5 === 'undefined') {
+      document.write('<script src="libs/p5.min.js"><\/script>');
+    }
+  </script>
+</head>
+<body>
+  <div id="splash">
+    <h1>SnowMaker &amp; Defender ☃</h1>
+    <p>gerando texturas procedurais e compilando shaders…</p>
+  </div>
+
+  <!-- ordem importa: utilidades → geometria → render → jogo → sketch -->
+  <script src="js/mathutils.js"></script>
+  <script src="js/collision.js"></script>
+  <script src="js/bezier.js"></script>
+  <script src="js/shaders.js"></script>
+  <script src="js/textures.js"></script>
+  <script src="js/revolution.js"></script>
+  <script src="js/arcball.js"></script>
+  <script src="js/editor.js"></script>
+  <script src="js/castle.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/hud.js"></script>
+  <script src="sketch.js"></script>
+</body>
+</html>
